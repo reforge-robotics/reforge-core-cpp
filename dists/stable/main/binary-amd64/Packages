@@ -473,6 +473,25 @@ Description: Reforge Joint Tracker C++ SDK
  hardware-free driver-loop demo for the Reforge Joint Tracker C++
  SDK.
 
+Package: reforge-core-joint-tracker
+Architecture: amd64
+Version: 3.1.0-1
+Priority: optional
+Section: libdevel
+Maintainer: Reforge Robotics <support@reforgerobotics.com>
+Depends: libc6 (>= 2.31), libgcc-s1 (>= 3.0), libstdc++6 (>= 9)
+Recommends: cmake, g++
+Filename: pool/main/r/reforge-core-joint-tracker/reforge-core-joint-tracker_3.1.0-1_amd64.deb
+Size: 906284
+MD5sum: f6e90e4979e7d982873391ae3538adc4
+SHA1: 9d7c68a732a20994063fc7b0761e811f3b732bdf
+SHA256: 8071d1a1addbbc3150c3d32c057b36f0a7a71bf5c69e2ead6bc3ff3e5d0e9a3c
+SHA512: 96499c64f1752ca2ddc35cac96da1680cd79ab3993e7c89e384dbf40d176bda98b9fea8a46f5874c51560a1c83ac7592fede6b8e70ecad67ad3b9bc502813141
+Description: Reforge Joint Tracker C++ SDK
+ Native STL headers, shared library, CMake package files, and a
+ hardware-free driver-loop demo for the Reforge Joint Tracker C++
+ SDK.
+
 Package: reforge-core-shaper-ros2
 Architecture: amd64
 Version: 2.0.15-1
@@ -847,6 +866,24 @@ MD5sum: ab9dc8d740b876bb983485bf3ab20496
 SHA1: 8dcb1124b7454003cbb4466ff89c0dddcb9e746f
 SHA256: 4800209648d473f6ab217e9717ccc8ef93e8847f9bb63bbfbbe0e582ccdd417e
 SHA512: 7f6dc789d8e4fda42bcc358a24e979b788898f6c2a967d052bb7f9f59a48d15f3efacb097da7f0e5cb7843a1e0e7069b6aee93de54d195d4c73902917bdd7347
+Description: ROS 2 adapter for the Reforge Shaper C++ SDK
+ Optional JointTrajectory message boundary for the installed
+ Reforge Shaper native backend.
+
+Package: reforge-core-shaper-ros2
+Architecture: amd64
+Version: 3.1.0-1
+Priority: optional
+Section: libs
+Maintainer: Reforge Robotics <support@reforgerobotics.com>
+Depends: reforge-core-shaper (= 3.1.0-1), ros-jazzy-builtin-interfaces, ros-jazzy-trajectory-msgs
+Recommends: cmake, g++
+Filename: pool/main/r/reforge-core-shaper-ros2/reforge-core-shaper-ros2_3.1.0-1_amd64.deb
+Size: 28546
+MD5sum: 00fa27fc6b7f8564b442cb6d84f399a2
+SHA1: 395f9c7940aca813225191c176d279ba0f91386a
+SHA256: bdf8deeb4db46cd3f250190d618ea0ee9c34c04a4db0db1a2d6afb3d54f21e3d
+SHA512: 72eb9d4e4811972299fb18363653e6e0c9d6314a20e1274d76fdfa34d00a730ab8b79881cf73cf46e08bc14b0c1415860adfb2e840fd7845dee001eeaca04ea2
 Description: ROS 2 adapter for the Reforge Shaper C++ SDK
  Optional JointTrajectory message boundary for the installed
  Reforge Shaper native backend.
@@ -1427,6 +1464,24 @@ Description: Reforge Shaper C++ SDK
  Native headers, shared libraries, CMake package files, and a
  hardware-free demo for the Reforge Shaper C++ SDK.
 
+Package: reforge-core-shaper
+Architecture: amd64
+Version: 3.1.0-1
+Priority: optional
+Section: libs
+Maintainer: Reforge Robotics <support@reforgerobotics.com>
+Depends: libc6 (>= 2.29), libgcc-s1 (>= 4.2), libgomp1 (>= 4.9), libstdc++6 (>= 9), libeigen3-dev, zlib1g
+Recommends: cmake, g++
+Filename: pool/main/r/reforge-core-shaper/reforge-core-shaper_3.1.0-1_amd64.deb
+Size: 8348480
+MD5sum: fa3e5ff7961c5be72a5300c1183bd186
+SHA1: 97ca83098cd3a4d2626e71331b337fe5c948be5c
+SHA256: b7aa5e7abbe051119e8ac2bebd9b21614106ac4cd3cb0d963c29843d7d3ad0f4
+SHA512: 97fc9b94f7cf92ff9ea264748959df04361238d95f1e40a68a143f87cbd5b52953aae06cc742369e74be0162ede6ca63d29283dc3b416f789ec4d9109be87a92
+Description: Reforge Shaper C++ SDK
+ Native headers, shared libraries, CMake package files, and a
+ hardware-free demo for the Reforge Shaper C++ SDK.
+
 Package: reforge-core
 Architecture: amd64
 Version: 2.0.15-1
@@ -1948,6 +2003,23 @@ MD5sum: 5a393abd7bda088ad6856d17586bde6c
 SHA1: f4852dab0b4b69c53330dfa9f5d2601f9524904e
 SHA256: 0dc5f22c85d70ce7ca50998ae6aeb35a4f729780bb287f5a7ed4b3512693dfb0
 SHA512: 9feb29a96f4527113f88afdd3bd7a60578ac88c253ac1b86dde25f5a80966edcc42450637fac629ec676c3fd6a10a5fc7ba2ef0ced3a0d54a5200c9c649b0efb
+Description: Reforge Robotics Core SDK
+ Meta package that installs the matching Reforge Core SDK
+ packages for one release version.
+
+Package: reforge-core
+Architecture: amd64
+Version: 3.1.0-1
+Priority: optional
+Section: metapackages
+Maintainer: Reforge Robotics <support@reforgerobotics.com>
+Depends: reforge-core-shaper (= 3.1.0-1), reforge-core-joint-tracker (= 3.1.0-1)
+Filename: pool/main/r/reforge-core/reforge-core_3.1.0-1_amd64.deb
+Size: 1406
+MD5sum: c674c73ccfc805bea4677f2c73718fcb
+SHA1: 5312ca2f3dc5dee46fbafa5b668b542f5f8f21ac
+SHA256: f98695e10f74f0a5bc0a7de9f254d5a6631c4bcfafafeec3f892666156421158
+SHA512: 5d5d2039708a0929b599b7584b84c19d724bb08236a73e9432425a0546ca78f84d5887b475fbed67535770c4fa1431c9ee62f7a0ecb494b158f99b7f0467ddae
 Description: Reforge Robotics Core SDK
  Meta package that installs the matching Reforge Core SDK
  packages for one release version.
