@@ -434,3 +434,22 @@ Description: Reforge Joint Tracker C++ SDK
  Native STL headers, shared library, CMake package files, and a
  hardware-free driver-loop demo for the Reforge Joint Tracker C++
  SDK.
+
+Package: reforge-core-joint-tracker
+Architecture: arm64
+Version: 3.1.1-1
+Priority: optional
+Section: libdevel
+Maintainer: Reforge Robotics <support@reforgerobotics.com>
+Depends: libc6 (>= 2.31), libgcc-s1 (>= 3.0), libstdc++6 (>= 9)
+Recommends: cmake, g++
+Filename: pool/main/r/reforge-core-joint-tracker/reforge-core-joint-tracker_3.1.1-1_arm64.deb
+Size: 883984
+MD5sum: 0a1cee3023b235142e39f3f40ef239f8
+SHA1: bfd3539825e6e7f517bdd3b0c723f5f8d0d1f89e
+SHA256: ab40c34a7457070a6baaff2e69b861c8cb22af2e45ae677ff7900e51b5444b79
+SHA512: b7fa828bcca45efbb2d24573cac95d0debbef9503920abc7969f68ba1ec9e14a10323f4021fa0ffd35c8dc127acdf99026f43572d85ccfd85572db3947760cad
+Description: Reforge Joint Tracker C++ SDK
+ Native STL headers, shared library, CMake package files, and a
+ hardware-free driver-loop demo for the Reforge Joint Tracker C++
+ SDK.
