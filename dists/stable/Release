@@ -1,28 +1,28 @@
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Tue, 15 Dec 2026 06:50:52 +0000
+Date: Wed, 16 Dec 2026 15:19:32 +0000
 Description: Reforge Robotics package repository
 Label: Reforge Robotics
 Origin: Reforge Robotics
 Suite: stable
 MD5Sum:
- 1dde5488037cf2fe4889997cbadb55bd           101151 main/binary-amd64/Packages
- fb6b495e83fded7a10d6592ffa4f453e            23722 main/binary-amd64/Packages.gz
- b4034b15530e27ac840f3f962df62dec            21891 main/binary-arm64/Packages
- 7f3c0a94f46f90e4d9c60907a3606cc1             5132 main/binary-arm64/Packages.gz
+ 2db9e43994ba826075f70627aa9d333b           104407 main/binary-amd64/Packages
+ 24954f11affda8742299ce72c7e86160            24440 main/binary-amd64/Packages.gz
+ b3a06007b0237e5a36eb889c5e6aa86e            22732 main/binary-arm64/Packages
+ 2f11182e3612c09736857299ba6ea0a0             5310 main/binary-arm64/Packages.gz
 SHA1:
- 8969113e2bdb3d9c9db4a81e88786c35175927b5           101151 main/binary-amd64/Packages
- a24ce4db6515704ade170d869af3162a9cf6a801            23722 main/binary-amd64/Packages.gz
- 91409144f78e47959b17a3bfea41e256090e302a            21891 main/binary-arm64/Packages
- 22ea4a51d4daeb5f0dc2170721fe9b80dd69d38b             5132 main/binary-arm64/Packages.gz
+ 2238c8f4272da81522c8d989420ddb995d553424           104407 main/binary-amd64/Packages
+ 09b23da05cd53463fe063e6196301a6df538050f            24440 main/binary-amd64/Packages.gz
+ a059051e798eb30b2d1d84041839590764161a42            22732 main/binary-arm64/Packages
+ 1186b20598040ffcf7866dd3baa1e19111698b07             5310 main/binary-arm64/Packages.gz
 SHA256:
- 61c84136fb866cad42635d1dde71a62149a996a25e35d5838788fd713fe39175           101151 main/binary-amd64/Packages
- b780aa98927545914ef9d37daa6fddf75ed21359c4de3971679ff047fdbc3f3e            23722 main/binary-amd64/Packages.gz
- 943d7151b8470e601d7687b93768adc419d6dc028dad5502e8641cf3dfe9f2a7            21891 main/binary-arm64/Packages
- c99deab77505992fe201870b09d439c09ce922473a3f137e58690d05a7324a0c             5132 main/binary-arm64/Packages.gz
+ 2deb5b6466cef6bdaca60bb7e8e1df7230d54aab4c5302a9e0154f2ad9ec02af           104407 main/binary-amd64/Packages
+ 6af9cb6695b03e82c3b85dba60fc2009a568d23749ac74935cfb34e3af08cb7d            24440 main/binary-amd64/Packages.gz
+ cc07c69ff222b10f888f163e458facf860e7ee9dc04a636c3fbb8f557551a76e            22732 main/binary-arm64/Packages
+ beaa8c171e78b1150709155afebbefa5c0d1fe7ca2331b9b51ab2fdb5980190a             5310 main/binary-arm64/Packages.gz
 SHA512:
- 2fdbf2b4f3f5815084fa1840285d1c64536fac97bc97bad535e7d6a62d32d31ea7d1bea211c2d8c0dec62eef470020fa3df72cb6d1ead2730301454cf69e1444           101151 main/binary-amd64/Packages
- 578bf7b64d5a6c80141999fb4695750c35b863512ec91a782372ee36e35ed87209fb521ebecf224bb1a37d160be289e34417ff5cf917ae1796248437a2ec8048            23722 main/binary-amd64/Packages.gz
- 53a23c13999b224993d0296b9d852b824151d6326b764c7909d60c10cdc0af7a50c5274f7937ed68936b167028c4a80a4d323a7ae2bbe7ef44d6d712b288c6c4            21891 main/binary-arm64/Packages
- 0af0cb4516d02e4765be82fb901b310371e72d73011604e6e935d68d775de9075a8d53aeb031a7266f5b9344e3f9c35b3e5fd4d363e5e1f1de47f20797e4b0af             5132 main/binary-arm64/Packages.gz
+ 3cf9c1375600ca2cf716364deb9b43660cc66ec8c9715b6174a54ee939a732deb4fb5ce64465d53abc6b65e3adaffd793fab4586e86daebe052081b9da691724           104407 main/binary-amd64/Packages
+ d57dcde069da524a3fd0471b977f886e1b9f376a9a04b7a2f5e6e80c9221b7e72b22eab90cb94138fd4ff84fa7cb75a050d7805827eb7892d739520fa867aaea            24440 main/binary-amd64/Packages.gz
+ 867cb467e8c342bcd6097ffbfdd4a720e5884aadb82fa99bf9ea8377d928504c9de1b6f707beb3ec44523dc59122fce1131a228c6cfe19f584f3fdef50ceb438            22732 main/binary-arm64/Packages
+ ceb2106712932f790d234fe78eb8e428a0ef86bab73b98a9aebea71e96557627580c49bad4ae79f1f99642ab9fd1eec76c2b004afc3618ffe425c43ef2c69bc5             5310 main/binary-arm64/Packages.gz
